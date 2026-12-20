@@ -28,5 +28,5 @@ This GitHub contains projects related to:
 - Financial modeling
 
   ## 📫 How to reach me
--  💼 [LinkedIn] www.linkedin.com/in/doniyor-yodgorov-b2431918a, - 📧 Email: doniyor.yodgorov1995@mail.ru 
+-  💼 [LinkedIn] www.linkedin.com/in/doniyor-yodgorov-b2431918a, - 📧 Email: doniyor.yodgor1995@gmail.com 
 ![Profile Views](https://komarev.com/ghpvc/?username=doniyoryodgorov&color=blue)
